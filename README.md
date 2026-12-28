@@ -1,6 +1,10 @@
 ﻿# Car Rental System (PHP & MySQL)
 
-A web-based car rental management system built with **PHP** and **MySQL** for browsing vehicles, booking cars, handling payments, and managing rentals from an admin panel.
+A web-based car rental management system for browsing vehicles, booking cars, handling payments, and managing rentals from an admin panel.
+
+## Screenshot
+
+![Car Rental Home Page](screenshots/home.png)
 
 ## Features
 
@@ -8,11 +12,13 @@ A web-based car rental management system built with **PHP** and **MySQL** for br
 - **Admin Panel** (`/admin`): Add or delete vehicles, view client requests, approve bookings, and manage customer messages.
 - **Database Tables**: `admin`, `cars`, `client`, `hire`, `message` (schema & sample data in `db/cars.sql`).
 
-## Tech Stack
+## Languages Used
 
-- **Backend**: PHP (`mysqli`)
-- **Database**: MySQL
-- **Frontend**: HTML, CSS, JavaScript (jQuery)
+- PHP
+- SQL
+- HTML
+- CSS
+- JavaScript
 
 ## Quick Start (XAMPP / WAMP)
 
